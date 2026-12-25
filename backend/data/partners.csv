@@ -1,0 +1,149 @@
+partner_id,market,skill,shifts,weekly_off,rating
+P001,Sector 56,Cleaning,Morning|Afternoon|Evening,1,4.32
+P002,Sector 56,Cleaning,Morning|Afternoon|Evening,2,4.53
+P003,Sector 56,Cleaning,Morning|Afternoon|Evening,3,4.47
+P004,Sector 56,Cleaning,Morning|Afternoon,0,4.88
+P005,Sector 56,Beauty,Morning|Afternoon,0,4.78
+P006,Sector 56,Beauty,Morning|Afternoon|Evening,1,4.27
+P007,Sector 56,Beauty,Morning|Afternoon|Evening,2,4.43
+P008,Sector 56,Plumbing,Morning|Evening,3,4.74
+P009,Sector 56,Electrical,Morning|Afternoon|Evening,2,4.69
+P010,Sector 56,Appliance Repair,Morning|Afternoon|Evening,2,4.45
+P011,Sector 56,Appliance Repair,Morning|Afternoon|Evening,3,4.33
+P012,Sector 57,Cleaning,Afternoon|Evening,0,4.64
+P013,Sector 57,Cleaning,Morning|Evening,1,4.79
+P014,Sector 57,Cleaning,Morning|Afternoon|Evening,2,4.9
+P015,Sector 57,Cleaning,Morning|Afternoon|Evening,3,4.45
+P016,Sector 57,Cleaning,Morning|Afternoon|Evening,0,4.82
+P017,Sector 57,Cleaning,Morning|Afternoon|Evening,1,4.28
+P018,Sector 57,Beauty,Morning|Afternoon|Evening,2,4.78
+P019,Sector 57,Beauty,Morning|Evening,3,4.23
+P020,Sector 57,Beauty,Morning|Afternoon|Evening,0,4.81
+P021,Sector 57,Beauty,Morning|Evening,1,4.59
+P022,Sector 57,Plumbing,Morning|Evening,2,4.23
+P023,Sector 57,Plumbing,Morning|Evening,3,4.76
+P024,Sector 57,Electrical,Morning|Afternoon|Evening,3,4.78
+P025,Sector 57,Appliance Repair,Morning|Afternoon|Evening,3,4.76
+P026,Sector 57,Appliance Repair,Morning|Evening,0,4.29
+P027,Sector 65,Cleaning,Morning|Afternoon|Evening,0,4.86
+P028,Sector 65,Cleaning,Morning|Afternoon|Evening,1,4.93
+P029,Sector 65,Cleaning,Morning|Afternoon|Evening,2,4.37
+P030,Sector 65,Beauty,Morning|Afternoon|Evening,3,4.58
+P031,Sector 65,Beauty,Morning|Afternoon|Evening,0,4.8
+P032,Sector 65,Beauty,Morning|Afternoon|Evening,1,4.29
+P033,Sector 65,Plumbing,Morning|Afternoon|Evening,2,4.7
+P034,Sector 65,Electrical,Afternoon,3,4.22
+P035,Sector 65,Appliance Repair,Morning|Afternoon|Evening,2,4.51
+P036,Sector 65,Appliance Repair,Afternoon,3,4.8
+P037,Sector 49,Cleaning,Morning|Afternoon|Evening,2,4.28
+P038,Sector 49,Cleaning,Morning|Afternoon|Evening,3,4.6
+P039,Sector 49,Cleaning,Morning|Evening,0,4.51
+P040,Sector 49,Cleaning,Morning|Afternoon|Evening,1,4.85
+P041,Sector 49,Beauty,Morning|Afternoon|Evening,1,4.81
+P042,Sector 49,Beauty,Morning|Afternoon|Evening,2,4.31
+P043,Sector 49,Beauty,Morning|Afternoon|Evening,3,4.89
+P044,Sector 49,Plumbing,Morning|Afternoon|Evening,1,4.29
+P045,Sector 49,Electrical,Morning|Afternoon|Evening,2,4.64
+P046,Sector 49,Appliance Repair,Morning|Afternoon|Evening,0,4.58
+P047,Sector 49,Appliance Repair,Morning|Evening,1,4.34
+P048,Sector 14,Cleaning,Morning|Afternoon|Evening,3,4.24
+P049,Sector 14,Cleaning,Morning|Afternoon|Evening,0,4.83
+P050,Sector 14,Cleaning,Morning|Evening,1,4.83
+P051,Sector 14,Cleaning,Morning|Evening,2,4.78
+P052,Sector 14,Cleaning,Morning|Afternoon|Evening,3,4.6
+P053,Sector 14,Beauty,Morning|Evening,0,4.49
+P054,Sector 14,Beauty,Morning|Afternoon|Evening,1,4.56
+P055,Sector 14,Beauty,Morning|Afternoon|Evening,2,4.47
+P056,Sector 14,Plumbing,Morning|Afternoon|Evening,2,4.91
+P057,Sector 14,Plumbing,Morning|Afternoon|Evening,3,4.6
+P058,Sector 14,Electrical,Morning|Afternoon|Evening,1,4.6
+P059,Sector 14,Appliance Repair,Morning|Afternoon|Evening,3,4.72
+P060,Sector 14,Appliance Repair,Morning|Afternoon|Evening,0,4.27
+P061,DLF Phase 1,Cleaning,Morning|Afternoon,2,4.3
+P062,DLF Phase 1,Cleaning,Evening,3,4.79
+P063,DLF Phase 1,Cleaning,Morning|Evening,0,4.64
+P064,DLF Phase 1,Cleaning,Morning|Afternoon|Evening,1,4.62
+P065,DLF Phase 1,Beauty,Morning|Afternoon|Evening,0,4.8
+P066,DLF Phase 1,Beauty,Morning|Afternoon,1,4.29
+P067,DLF Phase 1,Beauty,Morning|Afternoon|Evening,2,4.51
+P068,DLF Phase 1,Beauty,Morning|Afternoon|Evening,3,4.87
+P069,DLF Phase 1,Plumbing,Morning|Afternoon|Evening,2,4.44
+P070,DLF Phase 1,Electrical,Morning|Evening,1,4.49
+P071,DLF Phase 1,Appliance Repair,Morning|Afternoon,0,4.79
+P072,DLF Phase 1,Appliance Repair,Morning|Afternoon,1,4.74
+P073,DLF Phase 3,Cleaning,Morning|Evening,3,4.29
+P074,DLF Phase 3,Cleaning,Morning|Afternoon|Evening,0,4.54
+P075,DLF Phase 3,Cleaning,Morning|Afternoon|Evening,1,4.53
+P076,DLF Phase 3,Cleaning,Morning|Evening,2,4.28
+P077,DLF Phase 3,Cleaning,Evening,3,4.83
+P078,DLF Phase 3,Cleaning,Morning|Evening,0,4.69
+P079,DLF Phase 3,Cleaning,Morning|Evening,1,4.38
+P080,DLF Phase 3,Cleaning,Morning|Afternoon|Evening,2,4.88
+P081,DLF Phase 3,Beauty,Morning|Afternoon|Evening,3,4.24
+P082,DLF Phase 3,Beauty,Morning|Evening,0,4.84
+P083,DLF Phase 3,Beauty,Morning,1,4.78
+P084,DLF Phase 3,Beauty,Morning|Evening,2,4.35
+P085,DLF Phase 3,Beauty,Morning|Afternoon|Evening,3,4.67
+P086,DLF Phase 3,Beauty,Morning|Afternoon|Evening,0,4.34
+P087,DLF Phase 3,Beauty,Morning|Afternoon,1,4.66
+P088,DLF Phase 3,Plumbing,Morning|Afternoon|Evening,2,4.73
+P089,DLF Phase 3,Plumbing,Morning|Afternoon|Evening,3,4.94
+P090,DLF Phase 3,Electrical,Morning|Afternoon|Evening,0,4.63
+P091,DLF Phase 3,Electrical,Morning|Evening,1,4.63
+P092,DLF Phase 3,Appliance Repair,Morning|Evening,2,4.58
+P093,DLF Phase 3,Appliance Repair,Morning|Afternoon|Evening,3,4.3
+P094,DLF Phase 3,Appliance Repair,Morning|Afternoon|Evening,0,4.66
+P095,Golf Course Road,Cleaning,Morning|Afternoon|Evening,2,4.36
+P096,Golf Course Road,Cleaning,Morning|Afternoon|Evening,3,4.51
+P097,Golf Course Road,Cleaning,Morning|Afternoon|Evening,0,4.62
+P098,Golf Course Road,Cleaning,Morning|Afternoon|Evening,1,4.44
+P099,Golf Course Road,Cleaning,Morning|Afternoon|Evening,2,4.67
+P100,Golf Course Road,Beauty,Morning|Afternoon|Evening,2,4.89
+P101,Golf Course Road,Beauty,Morning|Afternoon|Evening,3,4.44
+P102,Golf Course Road,Beauty,Morning|Afternoon|Evening,0,4.25
+P103,Golf Course Road,Plumbing,Morning|Afternoon|Evening,1,4.45
+P104,Golf Course Road,Plumbing,Morning|Afternoon|Evening,2,4.21
+P105,Golf Course Road,Electrical,Morning|Afternoon|Evening,1,4.65
+P106,Golf Course Road,Appliance Repair,Morning|Afternoon,3,4.95
+P107,Golf Course Road,Appliance Repair,Morning|Afternoon|Evening,0,4.73
+P108,Golf Course Road,Appliance Repair,Morning|Afternoon|Evening,1,4.36
+P109,Sohna Road,Cleaning,Morning|Afternoon|Evening,3,4.94
+P110,Sohna Road,Cleaning,Morning,0,4.31
+P111,Sohna Road,Cleaning,Morning|Afternoon|Evening,1,4.77
+P112,Sohna Road,Cleaning,Morning|Afternoon|Evening,2,4.34
+P113,Sohna Road,Beauty,Morning|Afternoon|Evening,2,4.42
+P114,Sohna Road,Beauty,Morning|Afternoon|Evening,3,4.26
+P115,Sohna Road,Beauty,Morning|Evening,0,4.69
+P116,Sohna Road,Beauty,Morning|Afternoon|Evening,1,4.47
+P117,Sohna Road,Plumbing,Morning|Evening,2,4.78
+P118,Sohna Road,Electrical,Morning|Afternoon,2,4.64
+P119,Sohna Road,Appliance Repair,Morning|Afternoon|Evening,0,4.28
+P120,Sohna Road,Appliance Repair,Morning|Evening,1,4.33
+P121,MG Road,Cleaning,Morning|Afternoon|Evening,3,4.9
+P122,MG Road,Cleaning,Morning|Afternoon|Evening,0,4.21
+P123,MG Road,Cleaning,Morning|Afternoon|Evening,1,4.94
+P124,MG Road,Cleaning,Morning|Afternoon|Evening,2,4.88
+P125,MG Road,Cleaning,Morning|Evening,3,4.85
+P126,MG Road,Beauty,Morning|Afternoon|Evening,0,4.69
+P127,MG Road,Beauty,Evening,1,4.75
+P128,MG Road,Beauty,Morning|Afternoon|Evening,2,4.23
+P129,MG Road,Plumbing,Morning|Afternoon,0,4.55
+P130,MG Road,Electrical,Morning|Afternoon|Evening,1,4.62
+P131,MG Road,Electrical,Morning|Evening,2,4.23
+P132,MG Road,Appliance Repair,Morning|Afternoon|Evening,3,4.71
+P133,MG Road,Appliance Repair,Morning|Afternoon|Evening,0,4.75
+P134,Palam Vihar,Cleaning,Morning|Afternoon|Evening,1,4.84
+P135,Palam Vihar,Cleaning,Morning|Afternoon|Evening,2,4.22
+P136,Palam Vihar,Cleaning,Morning|Evening,3,4.38
+P137,Palam Vihar,Beauty,Morning|Afternoon|Evening,3,4.42
+P138,Palam Vihar,Beauty,Morning|Afternoon|Evening,0,4.86
+P139,Palam Vihar,Plumbing,Morning|Afternoon|Evening,3,4.81
+P140,Palam Vihar,Electrical,Afternoon|Evening,0,4.3
+P141,Palam Vihar,Appliance Repair,Afternoon|Evening,0,4.49
+P142,Palam Vihar,Appliance Repair,Morning|Afternoon|Evening,1,4.47
+P143,Sector 82,Cleaning,Morning|Afternoon|Evening,2,4.54
+P144,Sector 82,Cleaning,Morning|Afternoon|Evening,3,4.92
+P145,Sector 82,Beauty,Morning|Afternoon|Evening,3,4.38
+P146,Sector 82,Plumbing,Morning|Evening,3,4.76
+P147,Sector 82,Electrical,Morning|Afternoon|Evening,0,4.44
+P148,Sector 82,Appliance Repair,Morning|Evening,2,4.62

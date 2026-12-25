@@ -1,0 +1,22 @@
+{
+  "model": "Random Forest (scikit-learn), predicting demand relative to the historical weekday level",
+  "baseline": "Historical average for the same market, category, time slot and weekday",
+  "backtest_start": "2026-08-01",
+  "backtest_end": "2026-11-30",
+  "folds": 9,
+  "horizon_days": 14,
+  "model_scores": {
+    "mae_slot": 1.343,
+    "rmse_slot": 1.761,
+    "mae_market_category_day": 2.437,
+    "wape_city_day": 0.0793,
+    "bias": -0.0009
+  },
+  "baseline_scores": {
+    "mae_slot": 1.383,
+    "rmse_slot": 1.836,
+    "mae_market_category_day": 2.613,
+    "wape_city_day": 0.0748,
+    "bias": -0.0407
+  }
+}
